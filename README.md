@@ -1,4 +1,4 @@
-# DutyMeter 2026 Cross-Border Tariffs & EU 82 Cosmetic Allergens
+# NovaERP Compliance & Commerce Labs
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,103 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DutyMeter 2026 Cross-Border Tariffs & EU 82 Cosmetic Allergens is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://novaerp.vn/
+NovaERP Compliance & Commerce Labs is an independent software studio operated by Duong Nguyen in Ho Chi Minh City, Vietnam. It builds privacy‑first, browser‑local regulatory compliance and cross‑border e‑commerce tools, including DutyMeter tariffs, ExploitFirst CVE intelligence, InciShield allergen checking, CRAGate cyber‑resilience utilities, and a KeyVault Shopify app. The suite runs entirely in the browser, ensuring data never leaves the user’s device.
+
+**Areas:** Compliance · Commerce · Browser-Local · Vietnam · Open-Source
+
+## NovaERP Compliance & Commerce Labs on APIs.io
+
+Everything profiled for NovaERP Compliance & Commerce Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/novaerp-vn/](https://apis.io/providers/novaerp-vn/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Novaerp Vn Webhooks](https://apis.io/asyncapis/novaerp-vn/novaerp-vn-webhooks/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [NovaERP Compliance & Commerce Labs Domain Security](https://apis.io/security/novaerp-vn/novaerp-vn-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [NovaERP Compliance & Commerce Labs Plans Pricing](https://apis.io/plans/novaerp-vn/novaerp-vn-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://novaerp.vn/)
+- [Getting started](https://api.novaerp.vn/keyvault/docs)
+- [Support](https://api.novaerp.vn/keyvault/support)
+- [Changelog](https://novaerp.vn/changelog/)
+- [Terms of service](https://novaerp.vn/terms/)
+- [Privacy policy](https://novaerp.vn/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 33.9** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 39.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 40.0 |
+
+**Agent readiness 19.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/novaerp-vn/](https://apis.io/providers/novaerp-vn/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for NovaERP Compliance & Commerce Labs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/novaerp-vn/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
